@@ -1,0 +1,159 @@
+// Variáveis
+$primary-color: #0056d2;
+$secondary-color: #ff9800;
+$light-gray: #f4f4f4;
+$dark-gray: #333;
+$max-width: 1200px;
+
+// Reset simples
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  color: $dark-gray;
+  background: #fff;
+  line-height: 1.6;
+  margin: 0 auto;
+  width: 90%;
+  max-width: 1000px; 
+}
+
+// Containers
+.container {
+  width: 0%;
+  max-width: $max-width;
+  margin: auto;
+}
+
+// Header
+.header {
+  background: $primary-color;
+  color: #fff;
+  padding: 1rem 0;
+
+  .logo {
+    font-size: 1.5rem;
+    span { color: $secondary-color; }
+  }
+
+  .header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+  }
+
+  .nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+
+    &:hover {
+      color: $secondary-color;
+    }
+  }
+
+  .menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: #fff;
+  }
+}
+
+// Banner
+.banner {
+  background: $light-gray;
+  padding: 2rem;
+  margin: 1rem 0;
+  text-align: center;
+}
+
+// Layout principal
+.content {
+  display: grid;
+  gap: 1rem;
+  margin: 1rem 0;
+
+  .post {
+  max-width: 750px;   // largura máxima para não ficar gigante
+  margin: 40px auto;  // centralizar na tela
+  padding: 0 20px;    // espaço interno
+  font-family: "Georgia", "Times New Roman", serif;
+  line-height: 1.8;
+  font-size: 18px;
+  color: #222;
+  text-align: justify; // deixa o texto alinhado dos dois lados
+}
+
+    .btn {
+      display: inline-block;
+      margin-top: .5rem;
+      padding: .5rem 1rem;
+      background: $primary-color;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 4px;
+
+      &:hover {
+        background: $secondary-color;
+      }
+    }
+  }
+
+
+.sidebar {
+  margin-top: 2rem;
+
+  ul {
+    list-style: none;
+
+    li {
+      margin-bottom: .5rem;
+    }
+
+    a {
+      text-decoration: none;
+      color: $primary-color;
+
+      &:hover {
+        color: $secondary-color;
+      }
+    }
+  }
+}
+// Footer
+.footer {
+  background: $primary-color;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+// Responsividade
+@media (max-width: 768px) {
+  .nav ul {
+    display: none;
+    flex-direction: column;
+    background: $primary-color;
+    padding: 1rem;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav.active ul {
+    display: flex;
+  }
+}
